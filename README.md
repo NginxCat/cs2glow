@@ -65,8 +65,8 @@ bhop_enabled = 0
 
 Every CS2 update changes offsets, and the tool will silently do nothing with stale ones. To refresh:
 
-1. Grab [cs2-dumper](https://github.com/a2x/cs2-dumper), launch it with CS2 open, let it dump.
-2. Put the generated files into `offsets/output/` (replace the old ones).
+1. Grab [cs2-dumper](https://github.com/a2x/cs2-dumper), (or the exe in the offsets folder) launch it with CS2 open, let it dump.
+2. Open the Folder and wowy zowie all offsets are dumped (if not and you executed the exe from the offsets folder download the one i linked at 1. it should be working because it´s updated) 
 3. Open `src/offsets.hpp` and sync the values the tool actually uses:
    - `client_dll`: `dwEntityList`, `dwLocalPlayerController`, `dwLocalPlayerPawn`
    - `ccs_player_controller`: `m_hPlayerPawn`
