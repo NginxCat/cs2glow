@@ -45,15 +45,16 @@ Hold Space for bhop: alternates the jump cell between pressed (`0x10001`) and he
 
 Game updates break offsets - the tool then silently does nothing. Refresh:
 
-1. Run `offsets/cs2-dumper.exe` (or grab it from [a2x/cs2-dumper](https://github.com/a2x/cs2-dumper)) with CS2 open.
-2. Copy the dump over `offsets/output/`.
-3. Sync the used values in `src/offsets.hpp`:
+1. Run `offsets/cs2-dumper.exe` with CS2 open (if it fails, grab the latest from [a2x/cs2-dumper](https://github.com/a2x/cs2-dumper)).
+2. Open the folder - wowy zowie, all offsets are dumped. If it's empty, the bundled exe is outdated, use the one from the link (it's updated regularly).
+3. Copy the dump over `offsets/output/`.
+4. Sync the used values in `src/offsets.hpp`:
    - `client_dll`: `dwEntityList`, `dwLocalPlayerController`, `dwLocalPlayerPawn`
    - `ccs_player_controller`: `m_hPlayerPawn`
    - `ccs_player_pawn_base`: `m_iHealth`, `m_iTeamNum`, `m_vecAbsVelocity`, `m_fFlags`, `m_Glow`
    - `c_glow_property`: `m_fGlowColor`, `m_iGlowType`, `m_iGlowTeam`, `m_nGlowRange`, `m_nGlowRangeMin`, `m_glowColorOverride`, `m_bFlashing`, `m_flGlowTime`, `m_flGlowStartTime`, `m_bGlowing`
    - `buttons`: `jump`, `turnleft`, `turnright`
-4. `build.bat`, verify with `status` + `watch`.
+5. `build.bat`, verify with `status` + `watch`.
 
 ## Disclaimer
 
